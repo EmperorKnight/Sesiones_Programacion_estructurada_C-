@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Viernes_S11_Ejercicios_Grafos/1.0.0": {
+        "runtime": {
+          "Viernes_S11_Ejercicios_Grafos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Viernes_S11_Ejercicios_Grafos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

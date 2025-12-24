@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\bin\Debug\net9.0\Semana_8_Miercoles_Colas.exe
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\bin\Debug\net9.0\Semana_8_Miercoles_Colas.deps.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\bin\Debug\net9.0\Semana_8_Miercoles_Colas.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\bin\Debug\net9.0\Semana_8_Miercoles_Colas.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\bin\Debug\net9.0\Semana_8_Miercoles_Colas.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\refint\Semana_8_Miercoles_Colas.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\Semana_8_Miercoles_Colas.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_8_Miercoles_Colas\Semana_8_Miercoles_Colas\obj\Debug\net9.0\ref\Semana_8_Miercoles_Colas.dll

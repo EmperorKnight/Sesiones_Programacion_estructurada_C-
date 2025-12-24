@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\Ejemplares_VSCode\\Ejercicios_Morado\\Semana_8_Lunes_Pilasa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F5BF914-1129-4A79-A8F9-47A32D38A473}|Semana_8_Lunes_Pilasa\\Semana_8_Lunes_Pilasa.csproj|c:\\users\\usuario\\desktop\\ejemplares_vscode\\ejercicios_morado\\semana_8_lunes_pilasa\\semana_8_lunes_pilasa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F5BF914-1129-4A79-A8F9-47A32D38A473}|Semana_8_Lunes_Pilasa\\Semana_8_Lunes_Pilasa.csproj|solutionrelative:semana_8_lunes_pilasa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Ejemplares_VSCode\\Ejercicios_Morado\\Semana_8_Lunes_Pilasa\\Semana_8_Lunes_Pilasa\\Program.cs",
+              "RelativeDocumentMoniker": "Semana_8_Lunes_Pilasa\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Ejemplares_VSCode\\Ejercicios_Morado\\Semana_8_Lunes_Pilasa\\Semana_8_Lunes_Pilasa\\Program.cs",
+              "RelativeToolTip": "Semana_8_Lunes_Pilasa\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:25:08.454Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

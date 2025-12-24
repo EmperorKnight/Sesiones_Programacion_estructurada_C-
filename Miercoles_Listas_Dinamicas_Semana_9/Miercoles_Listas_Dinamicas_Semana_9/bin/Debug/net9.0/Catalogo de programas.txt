@@ -1,0 +1,3 @@
+------- Catalogo de programas instalados --------
+Programa #1: lu
+Programa #2: cla

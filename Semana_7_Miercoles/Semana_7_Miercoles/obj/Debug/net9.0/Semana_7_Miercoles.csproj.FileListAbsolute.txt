@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\bin\Debug\net9.0\Semana_7_Miercoles.exe
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\bin\Debug\net9.0\Semana_7_Miercoles.deps.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\bin\Debug\net9.0\Semana_7_Miercoles.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\bin\Debug\net9.0\Semana_7_Miercoles.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\bin\Debug\net9.0\Semana_7_Miercoles.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\refint\Semana_7_Miercoles.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\Semana_7_Miercoles.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Semana_7_Miercoles\Semana_7_Miercoles\obj\Debug\net9.0\ref\Semana_7_Miercoles.dll

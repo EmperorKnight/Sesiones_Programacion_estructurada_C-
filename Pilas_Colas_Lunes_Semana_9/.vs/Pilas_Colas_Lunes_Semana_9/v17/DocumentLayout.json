@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\Ejemplares_VSCode\\Ejercicios_Morado\\Pilas_Colas_Lunes_Semana_9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3A16158-1618-4A5D-9890-8830FCAF492B}|Pilas_Colas_Lunes_Semana_9\\Pilas_Colas_Lunes_Semana_9.csproj|c:\\users\\usuario\\desktop\\ejemplares_vscode\\ejercicios_morado\\pilas_colas_lunes_semana_9\\pilas_colas_lunes_semana_9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3A16158-1618-4A5D-9890-8830FCAF492B}|Pilas_Colas_Lunes_Semana_9\\Pilas_Colas_Lunes_Semana_9.csproj|solutionrelative:pilas_colas_lunes_semana_9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Ejemplares_VSCode\\Ejercicios_Morado\\Pilas_Colas_Lunes_Semana_9\\Pilas_Colas_Lunes_Semana_9\\Program.cs",
+              "RelativeDocumentMoniker": "Pilas_Colas_Lunes_Semana_9\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Ejemplares_VSCode\\Ejercicios_Morado\\Pilas_Colas_Lunes_Semana_9\\Pilas_Colas_Lunes_Semana_9\\Program.cs",
+              "RelativeToolTip": "Pilas_Colas_Lunes_Semana_9\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:18:22.214Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

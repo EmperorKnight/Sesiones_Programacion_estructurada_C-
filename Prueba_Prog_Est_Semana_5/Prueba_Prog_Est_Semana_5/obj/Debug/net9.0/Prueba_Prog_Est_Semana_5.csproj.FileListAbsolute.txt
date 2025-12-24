@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\bin\Debug\net9.0\Prueba_Prog_Est_Semana_5.exe
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\bin\Debug\net9.0\Prueba_Prog_Est_Semana_5.deps.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\bin\Debug\net9.0\Prueba_Prog_Est_Semana_5.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\bin\Debug\net9.0\Prueba_Prog_Est_Semana_5.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\bin\Debug\net9.0\Prueba_Prog_Est_Semana_5.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\refint\Prueba_Prog_Est_Semana_5.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\Prueba_Prog_Est_Semana_5.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Prueba_Prog_Est_Semana_5\Prueba_Prog_Est_Semana_5\obj\Debug\net9.0\ref\Prueba_Prog_Est_Semana_5.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Lunes_Semana_10_ArbolBinario/1.0.0": {
+        "runtime": {
+          "Lunes_Semana_10_ArbolBinario.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lunes_Semana_10_ArbolBinario/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\bin\Debug\net9.0\Viernes_Semana_8.exe
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\bin\Debug\net9.0\Viernes_Semana_8.deps.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\bin\Debug\net9.0\Viernes_Semana_8.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\bin\Debug\net9.0\Viernes_Semana_8.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\bin\Debug\net9.0\Viernes_Semana_8.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\refint\Viernes_Semana_8.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\Viernes_Semana_8.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Ejercicios_Morado\Viernes_Semana_8\Viernes_Semana_8\obj\Debug\net9.0\ref\Viernes_Semana_8.dll

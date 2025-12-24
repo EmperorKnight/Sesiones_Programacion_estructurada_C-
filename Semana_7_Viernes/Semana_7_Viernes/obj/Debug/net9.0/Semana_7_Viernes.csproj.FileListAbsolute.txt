@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\bin\Debug\net9.0\Semana_7_Viernes.exe
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\bin\Debug\net9.0\Semana_7_Viernes.deps.json
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\bin\Debug\net9.0\Semana_7_Viernes.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\bin\Debug\net9.0\Semana_7_Viernes.dll
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\bin\Debug\net9.0\Semana_7_Viernes.pdb
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.dll
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\refint\Semana_7_Viernes.dll
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.pdb
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\Semana_7_Viernes.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Semana_7_Viernes\Semana_7_Viernes\obj\Debug\net9.0\ref\Semana_7_Viernes.dll

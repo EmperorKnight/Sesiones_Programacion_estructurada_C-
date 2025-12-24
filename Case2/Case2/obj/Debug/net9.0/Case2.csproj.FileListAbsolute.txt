@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Case2\Case2\bin\Debug\net9.0\Case2.exe
+C:\Users\USUARIO\Desktop\Case2\Case2\bin\Debug\net9.0\Case2.deps.json
+C:\Users\USUARIO\Desktop\Case2\Case2\bin\Debug\net9.0\Case2.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Case2\Case2\bin\Debug\net9.0\Case2.dll
+C:\Users\USUARIO\Desktop\Case2\Case2\bin\Debug\net9.0\Case2.pdb
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.dll
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\refint\Case2.dll
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.pdb
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\Case2.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Case2\Case2\obj\Debug\net9.0\ref\Case2.dll

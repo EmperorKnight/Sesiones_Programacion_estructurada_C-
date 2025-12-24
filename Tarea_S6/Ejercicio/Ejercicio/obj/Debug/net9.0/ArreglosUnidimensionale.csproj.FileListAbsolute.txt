@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\bin\Debug\net9.0\ArreglosUnidimensionale.exe
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\bin\Debug\net9.0\ArreglosUnidimensionale.deps.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\bin\Debug\net9.0\ArreglosUnidimensionale.runtimeconfig.json
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\bin\Debug\net9.0\ArreglosUnidimensionale.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\bin\Debug\net9.0\ArreglosUnidimensionale.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\refint\ArreglosUnidimensionale.dll
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.pdb
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ArreglosUnidimensionale.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\Ejemplares_VSCode\Visual M\Tarea_S6\Ejercicio\Ejercicio\obj\Debug\net9.0\ref\ArreglosUnidimensionale.dll
